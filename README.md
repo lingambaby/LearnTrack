@@ -41,8 +41,8 @@ collections, exception handling, and clean code practices.
 ## Class Diagram
 Person
  └── Student
-
 Student → Enrollment ← Course
+
 
 ## How to Compile and Run
 1. Open the project folder on your system
